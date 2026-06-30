@@ -60,14 +60,21 @@ const koonporza = {
 
 ---
 
-## 📊 Where I'm strongest
+## 🧭 Comfort zones
 
-```text
-Backend & APIs        ██████████████████░░   90%
-Databases & Caching   █████████████████░░░   88%
-DevOps & Infra        ███████████████░░░░░   78%
-Frontend              ██████████████░░░░░░   72%
-```
+No bars, no scores — just where each tool actually sits in my day:
+
+<div align="center">
+
+| | Tools |
+| :-- | :-- |
+| 🟢 &nbsp;**Daily drivers** | `NestJS` &nbsp;`TypeScript` &nbsp;`Node.js` &nbsp;`PostgreSQL` &nbsp;`Redis` |
+| 🔵 &nbsp;**Reach for often** | `Next.js` &nbsp;`React` &nbsp;`Docker` &nbsp;`Supabase` &nbsp;`Tailwind` |
+| 🟣 &nbsp;**Exploring now** | `GraphQL` &nbsp;`WebSocket` &nbsp;`Queues` &nbsp;`Edge deploys` |
+
+</div>
+
+> 🧩 **Build the API** → 🗄️ **Model the data** → ⚡ **Cache the hot paths** → 🚀 **Ship to the edge**
 
 ---
 
@@ -118,16 +125,12 @@ A live-location feature inside my portfolio project:
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=KoonPorZa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=07070b&title_color=2ff3ff&icon_color=ff2e97" alt="KoonPorZa GitHub stats" />
-<img height="170" src="https://streak-stats.demolab.com/?user=KoonPorZa&theme=tokyonight&hide_border=true&background=07070b&ring=2ff3ff&fire=ff2e97&currStreakLabel=2ff3ff" alt="GitHub streak" />
+<img height="180" src="https://streak-stats.demolab.com/?user=KoonPorZa&theme=tokyonight&hide_border=true&background=07070b&ring=2ff3ff&fire=ff2e97&currStreakLabel=2ff3ff&sideLabels=2ff3ff&dates=8b8b9e" alt="GitHub streak" />
 
 <br/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KoonPorZa&layout=compact&theme=tokyonight&hide_border=true&bg_color=07070b&title_color=2ff3ff&langs_count=8" alt="Top languages" />
-
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KoonPorZa&theme=tokyo-night&hide_border=true&bg_color=07070b&color=2ff3ff&line=ff2e97&point=ffffff&area=true" alt="Contribution graph" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=KoonPorZa&theme=tokyo-night&hide_border=true&bg_color=07070b&color=2ff3ff&line=ff2e97&point=ffffff&area=true&area_color=2ff3ff" alt="Contribution graph" width="100%" />
 
 </div>
 
