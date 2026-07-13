@@ -1,7 +1,11 @@
 <!-- KoonPorZa · GitHub profile · custom-branded after koonporza.com -->
 
 <a href="https://koonporza.com">
-  <img src="assets/hero.svg" alt="KoonPorZa — Backend Developer · Bangkok, TH" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/light.svg">
+    <img src="assets/dark.svg" alt="KoonPorZa — Backend Developer · Bangkok, TH" width="100%" />
+  </picture>
 </a>
 
 ## 👋 `about`
